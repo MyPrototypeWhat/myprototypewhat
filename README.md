@@ -2,8 +2,7 @@
 [![trophy](https://github-profile-trophy-mu-nine.vercel.app/?theme=flat&title=-Followers)](https://github.com/ryo-ma/github-profile-trophy)
 
 ## About Me
-💭 Frontend developer exploring the intersection of AI agents and context engineering.
-🔭 Building tools that help developers manage LLM context, compress history, and ship AI-powered workflows.
+💭 I build developer tools for AI agents, from managing context to integrating tools and orchestrating media generation.
 🌱 Always learning and growing in the open source community.
 
 ## Projects & Contributions
@@ -20,15 +19,10 @@
   - [`@cherrystudio/ai-core`](https://www.npmjs.com/package/@cherrystudio/ai-core) [![npm downloads](https://img.shields.io/npm/dm/@cherrystudio/ai-core.svg)](https://www.npmjs.com/package/@cherrystudio/ai-core) — Unified AI provider interface based on Vercel AI SDK
   - [`@cherrystudio/ai-sdk-provider`](https://www.npmjs.com/package/@cherrystudio/ai-sdk-provider) [![npm downloads](https://img.shields.io/npm/dm/@cherrystudio/ai-sdk-provider.svg)](https://www.npmjs.com/package/@cherrystudio/ai-sdk-provider) — AI SDK provider bundle with CherryIN routing
 
-## Tech Stack
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Context Engineering](https://img.shields.io/badge/Context_Engineering-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+## What I Build
+- **Context engineering**: History compression, tool pruning, and memory for AI agents.
+- **Agent tools and desktop apps**: MCP integrations and AI workflows in TypeScript, Node.js, and Electron.
+- **Multimedia generation**: Model routing and fallback for image, video, speech, and audio workflows.
 
 ## Blog
 📝 Context Engineering Series — 8-part deep dive into building a context compiler for AI agents, covering history compression, tool pruning, VFS offloading, memory, snapshot/restore, provider adapters, and pipeline hooks.
